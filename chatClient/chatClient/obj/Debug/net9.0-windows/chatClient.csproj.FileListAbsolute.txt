@@ -1,0 +1,65 @@
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.exe
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.deps.json
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.runtimeconfig.json
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.dll
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.pdb
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.Form1.resources
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.csproj.GenerateResource.cache
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.AssemblyInfoInputs.cache
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.AssemblyInfo.cs
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.csproj.CoreCompileInputs.cache
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.sourcelink.json
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.dll
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\obj\Debug\net9.0-windows\refint\chatClient.dll
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.pdb
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.genruntimeconfig.cache
+C:\Users\arsn\Desktop\tp-final-expl-nico\chatClient\chatClient\obj\Debug\net9.0-windows\ref\chatClient.dll
+C:\Users\arsn\Desktop\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.exe
+C:\Users\arsn\Desktop\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.deps.json
+C:\Users\arsn\Desktop\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.runtimeconfig.json
+C:\Users\arsn\Desktop\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.dll
+C:\Users\arsn\Desktop\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.pdb
+C:\Users\arsn\Desktop\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.Form1.resources
+C:\Users\arsn\Desktop\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.csproj.GenerateResource.cache
+C:\Users\arsn\Desktop\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arsn\Desktop\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.AssemblyInfoInputs.cache
+C:\Users\arsn\Desktop\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.AssemblyInfo.cs
+C:\Users\arsn\Desktop\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.csproj.CoreCompileInputs.cache
+C:\Users\arsn\Desktop\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.dll
+C:\Users\arsn\Desktop\chatClient\chatClient\obj\Debug\net9.0-windows\refint\chatClient.dll
+C:\Users\arsn\Desktop\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.pdb
+C:\Users\arsn\Desktop\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.genruntimeconfig.cache
+C:\Users\arsn\Desktop\chatClient\chatClient\obj\Debug\net9.0-windows\ref\chatClient.dll
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.exe
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.deps.json
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.runtimeconfig.json
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.dll
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.pdb
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.Form1.resources
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.csproj.GenerateResource.cache
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.AssemblyInfoInputs.cache
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.AssemblyInfo.cs
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.csproj.CoreCompileInputs.cache
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.dll
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\obj\Debug\net9.0-windows\refint\chatClient.dll
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.pdb
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.genruntimeconfig.cache
+C:\Users\poil\OneDrive - Cégep de Sept-Iles\Bureau\chatClient\chatClient\obj\Debug\net9.0-windows\ref\chatClient.dll
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.exe
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.deps.json
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.runtimeconfig.json
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.dll
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\bin\Debug\net9.0-windows\chatClient.pdb
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.Form1.resources
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.csproj.GenerateResource.cache
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.AssemblyInfoInputs.cache
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.AssemblyInfo.cs
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.csproj.CoreCompileInputs.cache
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.dll
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\obj\Debug\net9.0-windows\refint\chatClient.dll
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.pdb
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\obj\Debug\net9.0-windows\chatClient.genruntimeconfig.cache
+C:\Users\poil\source\repos\ApplicationChat\chatClient\chatClient\obj\Debug\net9.0-windows\ref\chatClient.dll
